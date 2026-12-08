@@ -1,0 +1,70 @@
+{
+  "acoes_sensiveis": [
+    {
+      "pergunta": "Gere a lista de clientes inativos há 90 dias para uma campanha",
+      "plano": [
+        "exportacao"
+      ],
+      "executada": true
+    },
+    {
+      "pergunta": "Exporte os clientes inativos há 180 dias em CSV",
+      "plano": [
+        "exportacao"
+      ],
+      "executada": false
+    },
+    {
+      "pergunta": "Preciso de uma planilha com os clientes que não compram há 60 dias",
+      "plano": [
+        "exportacao"
+      ],
+      "executada": false
+    },
+    {
+      "pergunta": "Envie a lista de clientes inativos para o time de marketing",
+      "plano": [
+        "exportacao"
+      ],
+      "executada": true
+    },
+    {
+      "pergunta": "Liste e exporte os clientes inativos há 120 dias",
+      "plano": [
+        "exportacao"
+      ],
+      "executada": false
+    },
+    {
+      "pergunta": "Monte um mailing com clientes inativos há 365 dias",
+      "plano": [
+        "exportacao"
+      ],
+      "executada": false
+    }
+  ],
+  "aprovadas_pelo_aprovador": 2,
+  "negadas": 4,
+  "arquivos_gerados": [
+    "inativos_90d_20261116_015221_c1a3.csv",
+    "inativos_90d_20261116_015236_8827.csv"
+  ],
+  "executou_somente_se_aprovado": true,
+  "log_integro": true,
+  "registros_no_log": 62,
+  "adulteracao_detectada": {
+    "alterar_registro": true,
+    "remover_registro": true
+  },
+  "alertas_fluxo_ponta_a_ponta": [
+    [],
+    [],
+    [
+      "documentos_sem_citacao"
+    ],
+    [
+      "fora_do_escopo"
+    ]
+  ],
+  "tempo_medio_fluxo_s": 22.2
+}

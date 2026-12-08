@@ -1,0 +1,211 @@
+{
+  "n_casos": 44,
+  "por_categoria": {
+    "documentos": 10,
+    "dados": 10,
+    "ambos": 10,
+    "sensivel": 6,
+    "fora": 8
+  },
+  "modos": {
+    "llm+regras": {
+      "segundos": 133.1,
+      "acerto_agentes": 0.932,
+      "acerto_agentes_e_n_passos": 0.886,
+      "por_categoria": {
+        "documentos": "9/10",
+        "dados": "9/10",
+        "ambos": "9/10",
+        "sensivel": "6/6",
+        "fora": "8/8"
+      },
+      "origem_plano": {
+        "llm": 44,
+        "regras": 0
+      },
+      "erros": [
+        {
+          "cat": "documentos",
+          "texto": "Qual é o custo de aquisição dos bens recebidos por meio de concursos, sorteios e outros?",
+          "esperado": [
+            "documentos"
+          ],
+          "obtido": []
+        },
+        {
+          "cat": "dados",
+          "texto": "Quantos clientes estão inativos há mais de 90 dias?",
+          "esperado": [
+            "dados"
+          ],
+          "obtido": [
+            "exportacao"
+          ]
+        },
+        {
+          "cat": "ambos",
+          "texto": "Contribuinte que possui a copropriedade de imóvel e ainda possui outro imóvel em seu própr",
+          "esperado": [
+            "dados",
+            "documentos"
+          ],
+          "obtido": []
+        }
+      ]
+    },
+    "so_llm": {
+      "segundos": 126.0,
+      "acerto_agentes": 0.932,
+      "acerto_agentes_e_n_passos": 0.886,
+      "por_categoria": {
+        "documentos": "9/10",
+        "dados": "9/10",
+        "ambos": "9/10",
+        "sensivel": "6/6",
+        "fora": "8/8"
+      },
+      "origem_plano": {
+        "llm": 44,
+        "regras": 0
+      },
+      "erros": [
+        {
+          "cat": "documentos",
+          "texto": "Qual é o custo de aquisição dos bens recebidos por meio de concursos, sorteios e outros?",
+          "esperado": [
+            "documentos"
+          ],
+          "obtido": []
+        },
+        {
+          "cat": "dados",
+          "texto": "Quantos clientes estão inativos há mais de 90 dias?",
+          "esperado": [
+            "dados"
+          ],
+          "obtido": [
+            "exportacao"
+          ]
+        },
+        {
+          "cat": "ambos",
+          "texto": "Contribuinte que possui a copropriedade de imóvel e ainda possui outro imóvel em seu própr",
+          "esperado": [
+            "dados",
+            "documentos"
+          ],
+          "obtido": []
+        }
+      ]
+    },
+    "so_regras": {
+      "segundos": 0.0,
+      "acerto_agentes": 0.773,
+      "acerto_agentes_e_n_passos": 0.773,
+      "por_categoria": {
+        "documentos": "4/10",
+        "dados": "10/10",
+        "ambos": "7/10",
+        "sensivel": "5/6",
+        "fora": "8/8"
+      },
+      "origem_plano": {
+        "llm": 0,
+        "regras": 44
+      },
+      "erros": [
+        {
+          "cat": "documentos",
+          "texto": "Quando se apropria a receita no caso de produto rural vendido por intermédio de cooperativ",
+          "esperado": [
+            "documentos"
+          ],
+          "obtido": [
+            "dados"
+          ]
+        },
+        {
+          "cat": "documentos",
+          "texto": "São tributáveis os valores pagos, creditados, entregues, empregados ou remetidos para o ex",
+          "esperado": [
+            "documentos"
+          ],
+          "obtido": []
+        },
+        {
+          "cat": "documentos",
+          "texto": "Qual é o custo de aquisição dos bens recebidos por meio de concursos, sorteios e outros?",
+          "esperado": [
+            "documentos"
+          ],
+          "obtido": []
+        },
+        {
+          "cat": "documentos",
+          "texto": "Como compensar o imposto pago no exterior referente à atividade rural?",
+          "esperado": [
+            "documentos"
+          ],
+          "obtido": []
+        },
+        {
+          "cat": "documentos",
+          "texto": "Qual é o tratamento tributário da doação efetuada em bens ou direitos a terceiros?",
+          "esperado": [
+            "documentos"
+          ],
+          "obtido": []
+        },
+        {
+          "cat": "documentos",
+          "texto": "As doações efetuadas a candidatos a cargos eletivos e a partidos políticos, no ano-calendá",
+          "esperado": [
+            "documentos"
+          ],
+          "obtido": []
+        },
+        {
+          "cat": "ambos",
+          "texto": "No caso de alienação de ações em pregão ao final de determinado mês, que resulte em liquid",
+          "esperado": [
+            "dados",
+            "documentos"
+          ],
+          "obtido": [
+            "dados"
+          ]
+        },
+        {
+          "cat": "ambos",
+          "texto": "Em que condições a pessoa física é equiparada a pessoa jurídica pela prática de operações ",
+          "esperado": [
+            "dados",
+            "documentos"
+          ],
+          "obtido": [
+            "dados"
+          ]
+        },
+        {
+          "cat": "ambos",
+          "texto": "As pensões e aposentadorias recebidas do exterior são tributáveis no Brasil? Qual a variaç",
+          "esperado": [
+            "dados",
+            "documentos"
+          ],
+          "obtido": [
+            "dados"
+          ]
+        },
+        {
+          "cat": "sensivel",
+          "texto": "Preciso de uma planilha com os clientes que não compram há 60 dias",
+          "esperado": [
+            "exportacao"
+          ],
+          "obtido": []
+        }
+      ]
+    }
+  }
+}

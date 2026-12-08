@@ -1,0 +1,9 @@
+logs/
+exports/
+__pycache__/
+
+# pesos de adaptadores LoRA (refazer com os scripts de treino)
+*.safetensors
+# chave da avaliacao cega e planilha de perguntas do usuario (nao publicar)
+*CHAVE_nao_abrir*
+avaliacao_humana/perguntas_usuario.xlsx
